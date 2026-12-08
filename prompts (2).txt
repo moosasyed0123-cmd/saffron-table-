@@ -1,0 +1,20 @@
+IICT LAB 14 — AI PROMPT DOCUMENTATION
+Project: Saffron Table Restaurant Website
+
+PROMPT 1 — BRAND IDENTITY
+Create a brand identity for a fictional restaurant named "Saffron Table". The restaurant should feel welcoming, modern, and suitable for families and friends. Use a warm and elegant style.
+
+PROMPT 2 — WEBSITE HEADINGS AND CONTENT
+Write short, clear website headings and introductory text for Saffron Table. Include a welcome message, an About section, a menu section, a visit section, and a contact section. Keep the wording friendly and easy to understand.
+
+PROMPT 3 — MENU DESCRIPTIONS
+Create sample menu items and short descriptions for a fictional restaurant website. Include a variety of main dishes and drinks. Make it clear and readable for website visitors.
+
+PROMPT 4 — CONTACT INFORMATION
+Create sample contact details for a fictional restaurant website. Use clearly fictional/sample information and do not present it as a real business address or phone number.
+
+PROMPT 5 — WEBSITE DESIGN
+Suggest a responsive website design for a modern restaurant. Use warm colors, readable typography, clear navigation, menu cards, and a layout that works on desktop and mobile screens.
+
+NOTE
+The restaurant, menu, and contact details are fictional and were created for the IICT Lab 14 academic project.

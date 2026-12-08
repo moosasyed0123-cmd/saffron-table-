@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saffron Table — fresh food, warm hospitality, and memorable dining.">
+  <title>Saffron Table | Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: page-specific styling demonstration */
+    .welcome-note { color: #f6d7a7; letter-spacing: 2px; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">✦</span> Saffron Table</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="welcome-note">Good food. Good moments.</p>
+        <h1>A taste worth<br><span>remembering.</span></h1>
+        <p>Fresh ingredients, bold flavours, and a welcoming table for everyone.</p>
+        <a class="button button-primary" href="#menu">Explore our menu</a>
+      </div>
+    </section>
+
+    <section class="intro section-padding" id="about">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">Welcome to Saffron Table</p>
+          <h2>Made with care.<br>Served with heart.</h2>
+        </div>
+        <div>
+          <p>At Saffron Table, we believe a great meal brings people together. Our kitchen combines familiar favourites with fresh ideas, using quality ingredients and preparing every dish with care.</p>
+          <p>Whether it is a quick lunch or a relaxed dinner, there is always a place for you at our table.</p>
+          <a class="text-link" href="#contact">Come visit us <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-padding" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">From our kitchen</p>
+          <h2>Guest favourites</h2>
+          <p>A few delicious picks from our menu.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="food-art food-one" role="img" aria-label="Illustration of a grilled chicken plate"><span>🍗</span></div>
+            <div class="menu-card-body"><div class="dish-line"><h3>Grilled Chicken</h3><strong>Rs. 1,250</strong></div><p>Herb-marinated chicken served with seasoned vegetables.</p></div>
+          </article>
+          <article class="menu-card">
+            <div class="food-art food-two" role="img" aria-label="Illustration of a creamy pasta dish"><span>🍝</span></div>
+            <div class="menu-card-body"><div class="dish-line"><h3>Creamy Alfredo</h3><strong>Rs. 1,100</strong></div><p>Silky parmesan sauce tossed with perfectly cooked pasta.</p></div>
+          </article>
+          <article class="menu-card">
+            <div class="food-art food-three" role="img" aria-label="Illustration of a fresh burger"><span>🍔</span></div>
+            <div class="menu-card-body"><div class="dish-line"><h3>Classic Burger</h3><strong>Rs. 950</strong></div><p>Juicy grilled patty, crisp lettuce, and house sauce.</p></div>
+          </article>
+        </div>
+        <p class="menu-note">Prices and menu items are sample content for this student project.</p>
+      </div>
+    </section>
+
+    <section class="visit-section section-padding">
+      <div class="container visit-box">
+        <div><p class="eyebrow">Your table is waiting</p><h2>Make today delicious.</h2><p>Bring your friends and family for a relaxed dining experience.</p></div>
+        <a class="button button-light" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">We would love to hear from you</p>
+          <h2>Contact us</h2>
+          <p>Have a question or want to plan a visit? Send us a message.</p>
+          <div class="contact-detail"><strong>Address</strong><span>Sample Street, Karachi, Pakistan</span></div>
+          <div class="contact-detail"><strong>Phone</strong><span>+92 300 1234567</span></div>
+          <div class="contact-detail"><strong>Opening hours</strong><span>Monday – Sunday: 12:00 PM – 11:00 PM</span></div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..." required minlength="10"></textarea>
+          <button class="button button-primary" type="submit">Send message</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span> Saffron Table</a>
+      <p style="color:#d8c9b7;">© 2026 Saffron Table. Student project for IICT Lab 14.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
